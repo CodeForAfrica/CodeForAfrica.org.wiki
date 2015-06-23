@@ -1,1 +1,1 @@
-Home Subpages (4):  Program Design   |   Program Management  |   Project Tracking   |   Communications
+Home Subpages (4):  [Program Design](https://github.com/CodeForAfrica/CodeForAfrica.org/wiki/Program-Design)   |   Program Management  |   Project Tracking   |   Communications

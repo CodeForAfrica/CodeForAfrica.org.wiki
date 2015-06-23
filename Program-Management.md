@@ -28,7 +28,9 @@ TBD
 TBD
 ## Events/Community
 ### Hacks/Hackers Africa
- Guidelines wiki
+ 1. Guidelines wiki
+
+ 2. Hacks/Hackers Africa Chapters
 + South Africa
 
  * Cape Town Hacks/Hackers
@@ -38,6 +40,6 @@ TBD
 + Nigeria
 
 
-#### Template for HH meetups
-TBD
+ 3. Template for HH meetups
+
 

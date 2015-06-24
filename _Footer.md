@@ -1,1 +1,0 @@
-Home Subpages (4):  [Program Design](https://github.com/CodeForAfrica/CodeForAfrica.org/wiki/Program-Design)   |   [Program Management](https://github.com/CodeForAfrica/CodeForAfrica.org/wiki/Program-Management)  |   Project Tracking   |   [Communications](https://github.com/CodeForAfrica/CodeForAfrica.org/wiki/Communications)
